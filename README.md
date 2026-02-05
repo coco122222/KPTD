@@ -18,7 +18,7 @@ KPTD presents a **text-guided, semi-supervised, disentangled and trustworthy** s
 
 # 📌 Highlights
 
-### 🔺 Knowledge-Prompted Adaptation & Localization (KPAL)
+### 🔺 Knowledge-Aware Prompt Learning (KPAL)
 ### 🔺 Foreground–Background Disentangled Learning (FBDL)
 ### 🔺 Foreground–Background Trustworthy Fusion (FBTF)
 
