@@ -1,4 +1,4 @@
-# 🩺 KPTD: Knowledge-Prompted Trustworthy Disentangled Learning  
+#  KPTD-
 ### for Thyroid Ultrasound Segmentation with Limited Annotations
 
 Official PyTorch implementation of:
@@ -79,7 +79,7 @@ python tus_main.py \
     --num-labeled 200 \
     --total-samples 1200 \
     --labeled-batch-size 2 \
-    --epochs 200 \
+    --epochs 300 \
     --use-text True \
     --text-path ./data/train/text.xlsx
 ```
